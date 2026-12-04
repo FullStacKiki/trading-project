@@ -4,7 +4,6 @@
 #include <stdio.h>
 
 const u8 insider_mode[] = "BUYLOW";
-void clear_screen() { printf("\033[2J\033[H"); }
 /**
  * Implementation of the main menu
  */
@@ -47,7 +46,7 @@ i32 main_menu(Settings *TradeSettings) {
     }
     if (inside) {
       if (choice == '3') {
-      clear_screen();
+        clear_screen();
         inside_menu(TradeSettings);
       } else if (choice == '4') {
         return 0;
